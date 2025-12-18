@@ -1,0 +1,14 @@
+'Patient', 'Admission Date', 'Doctor', 'Diagnosis', 'Discharge Date', 'Doctor Charge', 'Medical Charge', 'Total Amount'ritesh,N/A,dr. anand,N/A,2025-05-29,500.0,600.0,1100.0
+vijay,N/A,dr. anand,N/A,2025-05-05,500.0,500.0,1000.0
+vijay,N/A,dr. anand,N/A,2025-05-14,500.0,699.0,1199.0
+vijay,N/A,dr. anand,N/A,2025-05-16,500.0,5555.0,6055.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-13,500.0,566.0,1066.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-12,500.0,500.0,1000.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-21,500.0,500.0,1000.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-21,500.0,500.0,1000.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-06,500.0,1000.0,1500.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-15,500.0,600.0,1100.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-09,500.0,600.0,1100.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-16,500.0,2000.0,2500.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-05-18,500.0,400.0,900.0
+vijay,2025-05-20,dr. anand,blood pressure,2025-10-09,500.0,600.0,1100.0

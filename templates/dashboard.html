@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | Hospital Management</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #1f4037, #99f2c8);
+      color: white;
+    }
+
+    .container {
+      text-align: center;
+      margin-top: 80px;
+    }
+
+    h1 {
+      font-size: 40px;
+      margin-bottom: 40px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      margin: 12px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      background: #00c9ff;
+      color: black;
+      font-weight: bold;
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #92fe9d;
+      transform: translateY(-3px);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome to Hospital Management System</h1>
+
+    <a href="/add_patient" class="btn">Add Patient</a>
+    <a href="/view_patients" class="btn">View Patients</a>
+
+    <a href="/add_doctor" class="btn">Add Doctor</a>
+    <a href="/view_doctors" class="btn">View Doctors</a>
+
+    <a href="/book_appointment" class="btn">Book Appointment</a>
+    <a href="/view_appointments" class="btn">View Appointments</a>
+
+    <a href="/generate_bill" class="btn">Generate Bill</a>
+    <a href="/view_bills" class="btn">View Bills</a>
+  </div>
+</body>
+</html>

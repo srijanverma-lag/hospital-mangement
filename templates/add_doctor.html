@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Add Doctor | Hospital</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      background: linear-gradient(to right, #141e30, #243b55);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      margin: 0;
+      padding: 0;
+    }
+
+    .form-container {
+      width: 400px;
+      margin: 80px auto;
+      padding: 30px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      backdrop-filter: blur(8px);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    input[type="text"],
+    input[type="number"],
+    input[type="tel"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #00c9ff;
+      border: none;
+      font-size: 16px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #92fe9d;
+    }
+
+    .back-btn {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Add Doctor</h2>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <p style="color:lightgreen; text-align:center;">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+    <form method="post">
+      <input type="text" name="id" placeholder="Doctor ID" required>
+      <input type="text" name="name" placeholder="Full Name" required>
+      <input type="text" name="specialization" placeholder="Specialization" required>
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+      <input type="number" name="experience" placeholder="Experience (Years)" required>
+      <button type="submit">Save Doctor</button>
+    </form>
+    <a class="back-btn" href="/dashboard">← Back to Dashboard</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+  <style>
+    body {
+      background: linear-gradient(to right, #2b5876, #4e4376);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      padding: 0;
+      margin: 0;
+    }
+
+    .form-container {
+      width: 420px;
+      margin: 70px auto;
+      padding: 30px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 10px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      backdrop-filter: blur(8px);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    select, input[type="date"], input[type="time"] {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #00d2ff;
+      border: none;
+      font-size: 16px;
+      border-radius: 5px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #3a7bd5;
+    }
+
+    .back-btn {
+      display: block;
+      text-align: center;
+      margin-top: 15px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-container">
+    <h2>Book Appointment</h2>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        {% for category, message in messages %}
+          <p style="color:lightgreen; text-align:center;">{{ message }}</p>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+    <form method="post">
+      <label>Patient Name:</label>
+      <select name="patient" required>
+        {% for p in patients %}
+          <option value="{{ p[1] }}">{{ p[1] }}</option>
+        {% endfor %}
+      </select>
+
+      <label>Doctor:</label>
+      <select name="doctor" required>
+        {% for d in doctors %}
+          <option value="{{ d[1] }}">{{ d[1] }} ({{ d[2] }})</option>
+        {% endfor %}
+      </select>
+
+      <label>Date:</label>
+      <input type="date" name="date" required>
+
+      <label>Time:</label>
+      <input type="time" name="time" required>
+
+      <button type="submit">Confirm Appointment</button>
+    </form>
+    <a class="back-btn" href="/dashboard">← Back to Dashboard</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,46 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body font */
+  body {
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  /* Stylish scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
+  /* Buttons general style */
+  button, .btn {
+    transition: 0.3s ease all;
+  }
+  
+  button:hover, .btn:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Links without underline */
+  a {
+    text-decoration: none;
+  }
+  
+  /* Input focus style */
+  input:focus, select:focus {
+    outline: 2px solid #1abc9c;
+  }
+  

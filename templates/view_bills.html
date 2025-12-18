@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>View Bills</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f1f1f1;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h2>All Bills</h2>
+    <table>
+        <tr>
+            <th>Patient</th>
+            <th>Admission Date</th>
+            <th>Doctor</th>
+            <th>Disease</th>
+            <th>Discharge Date</th>
+            <th>Doctor Fee</th>
+            <th>Medical Fee</th>
+            <th>Total</th>
+        </tr>
+        {% for bill in bills %}
+        <tr>
+            {% for field in bill %}
+            <td>{{ field }}</td>
+            {% endfor %}
+        </tr>
+        {% endfor %}
+    </table>
+</div>
+</body>
+</html>
